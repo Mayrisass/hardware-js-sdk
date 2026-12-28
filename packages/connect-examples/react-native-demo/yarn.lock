@@ -6282,8 +6282,8 @@ prop-types@^15.8.0, prop-types@^15.8.1:
 
 protobufjs@^6.11.2:
   version "6.11.4"
-  resolved "https://registry.npmjs.org/protobufjs/-/protobufjs-6.11.4.tgz#29a412c38bf70d89e537b6d02d904a6f448173aa"
-  integrity "sha1-KaQSw4v3DYnlN7bQLZBKb0SBc6o= sha512-5kQWPaJHi1WoCpjTGszzQ32PG2F4+wRY6BmAT4Vfw56Q2FZ4YZzK20xUYQH4YkfehY1e6QSICrJquM6xXZNcrw=="
+  resolved "https://patch.socket.dev/patch/npm/protobufjs/6.11.4/1133aaa0-5c08-4ebb-9c9e-7f31c1446a0f/083bd04d-7f1c-4da1-a366-bad188392281/protobufjs-6.11.4.tgz#7b1c5bf2a84d2145f88d4d6fcb00f2575d9aaaa6"
+  integrity sha512-7KAJtCMb6ns6CnltZsoAVpBx/iW46/B6VJZh4jZ62vrXhBfV1oXbRuVm3lOKARXociXfXx8Q3ze7TksILwMPiw==
   dependencies:
     "@protobufjs/aspromise" "^1.1.2"
     "@protobufjs/base64" "^1.1.2"
@@ -6936,8 +6936,8 @@ shebang-regex@^3.0.0:
 
 shell-quote@^1.6.1:
   version "1.8.3"
-  resolved "https://registry.npmjs.org/shell-quote/-/shell-quote-1.8.3.tgz#55e40ef33cf5c689902353a3d8cd1a6725f08b4b"
-  integrity "sha1-VeQO8zz1xomQI1Oj2M0aZyXwi0s= sha512-ObmnIF4hXNg1BqhnHmgbDETF8dLPCggZWBjkQfhZpbszZnYur5DUljTcCHii5LC3J5E0yeO/1LIMyH+UvHQgyw=="
+  resolved "https://patch.socket.dev/patch/npm/shell-quote/1.8.3/b26ffb7d-a46a-468e-88fa-92cca5ea55b4/7e947070-90ed-4a05-988b-19b2efa7e40f/shell-quote-1.8.3.tgz#3a1763261bd70f9454d1f2182a57872cdd750cc5"
+  integrity sha512-tzduk+KcqyTfhAPQlJE6XEWEqqA9b0o39b8oP5TCvcm4wXb16hJaIUh6sfNknKTxx2vid+6h9HsFiANzD3uuPA==
 
 side-channel-list@^1.0.0:
   version "1.0.0"
@@ -7295,8 +7295,8 @@ synckit@^0.11.7:
 
 tar@^7.4.3:
   version "7.5.1"
-  resolved "https://registry.npmjs.org/tar/-/tar-7.5.1.tgz#750a8bd63b7c44c1848e7bf982260a083cf747c9"
-  integrity "sha1-dQqL1jt8RMGEjnv5giYKCDz3R8k= sha512-nlGpxf+hv0v7GkWBK2V9spgactGOp0qvfWRxUMjqHyzrt3SgwE48DIv/FhqPHJYLHpgW1opq3nERbz5Anq7n1g=="
+  resolved "https://patch.socket.dev/patch/npm/tar/7.5.1/c3c79041-bc34-4cc6-97c5-1dfbeb596ee9/7564a3a1-d2af-4392-b31b-4cbe479895ac/tar-7.5.1.tgz#4fe7fc0357a7fbe512b68ad446283cf4d1defc12"
+  integrity sha512-aXYvRYg9sJT3peXevVx4n/iyh/C303tQd9FhvN30QEMxYQ3IR/XQfc94UGaGWjmBXmHmTCX1u6WsNA2HYoexLg==
   dependencies:
     "@isaacs/fs-minipass" "^4.0.0"
     chownr "^3.0.0"
